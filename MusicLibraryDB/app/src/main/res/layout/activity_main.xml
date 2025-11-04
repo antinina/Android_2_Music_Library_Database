@@ -1,0 +1,256 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".MainActivity">
+
+    <!-- Ovo je naslov-->
+    <TextView
+        android:id="@+id/game_name"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:text="MUSIC LIBRARY"
+        android:textStyle="bold"
+        android:textColor="#4CAF50"
+        android:fontFamily="serif-monospace"
+        android:textSize="35dp"
+
+        android:layout_marginTop="50dp"
+        android:layout_marginBottom="20dp"
+        app:layout_constraintTop_toTopOf="parent"
+
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.0"
+
+        app:layout_constraintStart_toStartOf="parent"
+        />
+
+
+
+
+    <!-- Sve-->
+    <LinearLayout
+        android:id="@+id/verticalLayout0"
+        android:layout_width="wrap_content"
+        android:layout_height="0dp"
+        android:orientation="vertical"
+        android:gravity="center"
+
+        android:layout_margin="25dp"
+        android:layout_marginBottom="25dp"
+
+        app:layout_constraintTop_toBottomOf="@id/game_name"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        >
+        <!-- login-->
+        <LinearLayout
+            android:id="@+id/verticalLayoutLogin"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:gravity="center"
+            android:layout_marginBottom="10dp"
+            android:layout_margin="15dp"
+            >
+
+                <LinearLayout
+                android:id="@+id/verticalLayout3"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center"
+
+                android:layout_margin="10dp"
+
+                >
+                <TextView
+                    android:id="@+id/tvUsername"
+                    android:layout_width="wrap_content"
+                    android:layout_height="match_parent"
+                    android:text="Username"
+                    android:textSize="16dp"
+                    android:gravity="center"
+                    android:layout_marginEnd="10dp"
+
+
+                    />
+
+                <EditText
+                    android:id="@+id/etUsername"
+                    android:layout_width="wrap_content"
+                    android:layout_height="match_parent"
+
+
+                    android:ems="10"
+                    android:hint="username"
+                    android:inputType="text"
+                    android:text=""
+
+
+                    />
+            </LinearLayout>
+
+                <LinearLayout
+                    android:id="@+id/verticalLayout4"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:gravity="center"
+
+                    android:layout_margin="10dp"
+
+                    >
+
+                    <TextView
+                        android:id="@+id/tvPassword"
+                        android:layout_width="wrap_content"
+                        android:layout_height="match_parent"
+                        android:text="Password"
+                        android:textSize="16dp"
+                        android:gravity="center"
+                        android:layout_marginEnd="10dp"
+
+                        />
+
+                    <EditText
+                        android:id="@+id/etPassword"
+                        android:layout_width="wrap_content"
+                        android:layout_height="match_parent"
+
+                        android:ems="10"
+                        android:hint="password"
+                        android:inputType="text"
+                        android:text=""
+
+
+                        />
+                </LinearLayout>
+
+                <LinearLayout
+                android:id="@+id/verticalLayout5"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center"
+
+                android:layout_margin="10dp"
+
+
+
+                >
+
+                <Button
+                    android:id="@+id/btnLogin"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="10dp"
+
+                    android:text="Uloguj se"
+
+                    />
+                    <Button
+                        android:id="@+id/btnRegister"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="10dp"
+
+                        android:text="Registracija"
+
+                        />
+
+            </LinearLayout>
+
+        </LinearLayout><!-- login-->
+
+        <!-- Meni-->
+        <LinearLayout
+            android:id="@+id/verticalLayoutMenu"
+
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+
+            android:layout_marginBottom="10dp"
+            android:layout_margin="15dp"
+            android:gravity="center"
+
+            android:orientation="vertical">
+
+            <TextView
+                android:id="@+id/tvMeni"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:gravity="center"
+                android:text="Meni"
+                android:fontFamily="serif-monospace"
+                android:textStyle="bold"
+                android:textSize="25dp"
+                android:layout_marginTop="15dp"
+
+                />
+
+            <Button
+                android:id="@+id/btnSongs"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                app:cornerRadius="0dp"
+
+                android:backgroundTint="#444444"
+                android:text="Pesme"
+
+                />
+
+            <Button
+                android:id="@+id/btnGenres"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                app:cornerRadius="0dp"
+
+                android:backgroundTint="#444444"
+                android:text="Zanrovi"
+
+                />
+
+            <Button
+                android:id="@+id/btnArtists"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                app:cornerRadius="0dp"
+
+                android:backgroundTint="#444444"
+                android:text="Izvodjaci"
+
+                />
+            <Button
+                android:id="@+id/btnPlaylists"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                app:cornerRadius="0dp"
+
+                android:backgroundTint="#444444"
+                android:text="Moje plejliste"
+
+                />
+            <Button
+                android:id="@+id/btnLogout"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+
+                android:text="Izloguj se"
+
+                />
+
+        </LinearLayout><!-- Meni-->
+
+    </LinearLayout><!-- sve-->
+
+</androidx.constraintlayout.widget.ConstraintLayout>
