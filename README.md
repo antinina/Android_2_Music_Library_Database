@@ -1,5 +1,5 @@
-#Course: Software Development for Embedded Operating Systems
-##Task 4 – Android Project + SQL
+# Course: Software Development for Embedded Operating Systems
+## Task 4 – Android Project + SQL
 
  - The goal of this assignment is to implement an application for adding and searching songs - **Music Library Database**,
 as well as creating playlists according to the user’s preferences.
